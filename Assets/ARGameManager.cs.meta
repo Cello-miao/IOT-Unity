@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a8a124c6f9be51e498551bd53b3c28dc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - trashCanPrefab: {fileID: 617401324249303230, guid: 3a8714c5ad095404da411c19a891673b, type: 3}
+  - truckPrefab: {fileID: 5407052852431123296, guid: 80bc79bf6b454114da35a458930f566b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

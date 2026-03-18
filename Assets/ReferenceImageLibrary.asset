@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5408380750862229238
+  m_GuidHigh: 984715162451561145
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4971162099558726783
+      m_GuidHigh: 9506345611944368008
+    m_SerializedTextureGuid:
+      m_GuidLow: 6220715152479531525
+      m_GuidHigh: 8839740799003084552
+    m_Size: {x: 0.05, y: 0.06733539}
+    m_SpecifySize: 1
+    m_Name: Can_B
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5087372012078774857
+      m_GuidHigh: 13722630982891129261
+    m_SerializedTextureGuid:
+      m_GuidLow: 6414421887407474108
+      m_GuidHigh: 10605115930824668841
+    m_Size: {x: 0.05, y: 0.06712259}
+    m_SpecifySize: 1
+    m_Name: Can_B
+    m_Texture: {fileID: 2800000, guid: b669c5bc9ab85904a9f6a332c0f02c93, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5211950965147137760
+      m_GuidHigh: 1546354226943457683
+    m_SerializedTextureGuid:
+      m_GuidLow: 15538758269740346723
+      m_GuidHigh: 8161945732477251240
+    m_Size: {x: 0.044108048, y: 0.0673754}
+    m_SpecifySize: 1
+    m_Name: Can_C
+    m_Texture: {fileID: 2800000, guid: 86896d63c251d7a4a86e525c660e4571, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5760710248681138368
+      m_GuidHigh: 11202433361410433720
+    m_SerializedTextureGuid:
+      m_GuidLow: 17061023024493277147
+      m_GuidHigh: 9618833278477733754
+    m_Size: {x: 0.05, y: 0.05}
+    m_SpecifySize: 1
+    m_Name: TruckStart
+    m_Texture: {fileID: 2800000, guid: 2faeafdbee0cecc47a0f5f6de7f57c85, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5431336226945187406
+      m_GuidHigh: 17311721760272995773
+    m_SerializedTextureGuid:
+      m_GuidLow: 11886214091998289994
+      m_GuidHigh: 216212818521699914
+    m_Size: {x: 1, y: 1}
+    m_SpecifySize: 1
+    m_Name: Map
+    m_Texture: {fileID: 2800000, guid: a5cce04a50bda4f44a36dfb369240003, type: 3}
